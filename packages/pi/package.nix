@@ -2,7 +2,7 @@
 
 let
   inherit (pkgs) stdenv lib;
-  version = "1.5.1";
+  version = "1.9.0";
 
   # upstream ships platform-native binaries as github release assets; the npm
   # package is a plain node package that needs a node runtime, the release
@@ -10,19 +10,19 @@ let
   sources = {
     "x86_64-linux" = {
       slug = "linux-x64";
-      hash = "sha256-UVm+09L5bqBolTNydKf4T4X40dGZ8/O988FvwDAu5CM=";
+      hash = "sha256-lgWYUzQKK7WtL9k6zk0p4WuteOfgj8HOuKSWYPARIws=";
     };
     "aarch64-linux" = {
       slug = "linux-arm64";
-      hash = "sha256-QGK3aKQi6VPrw7lq40isqK0QAF1r1t+s1BfeWZgfMCA=";
+      hash = "sha256-4ixAjAlLZcx+JvPNkKIsyc/JWTGhNCXZAiSlwq1gBpg=";
     };
     "x86_64-darwin" = {
       slug = "darwin-x64";
-      hash = "sha256-U3hQd6WuAa9CBS/C06haG17DAe1BDVLmqOnjoelWQ8g=";
+      hash = "sha256-Yowclex8l3wFPZyQ1KDWMFnN0Tct8T71ZejZzAK6fVM=";
     };
     "aarch64-darwin" = {
       slug = "darwin-arm64";
-      hash = "sha256-mUXxQ8cn7YhPXH+H66evjmb7hTHmbhodutTwe0mapvs=";
+      hash = "sha256-21u/1Q1jlIJ8vSQqhQ2/ZHhnjkSTpbXwCQQuL673FtQ=";
     };
   };
 
