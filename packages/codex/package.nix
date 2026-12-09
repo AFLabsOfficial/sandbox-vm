@@ -2,7 +2,7 @@
 
 let
   inherit (pkgs) stdenv lib;
-  version = "0.167.0";
+  version = "0.175.0";
 
   # upstream ships platform-native binaries via versioned tags on the same
   # @openai/codex npm package (the @openai/codex-<slug> aliases all resolve
@@ -13,22 +13,22 @@ let
     "x86_64-linux" = {
       slug = "linux-x64";
       triple = "x86_64-unknown-linux-musl";
-      hash = "sha256-0Y38dc/i5Y5iS9zvmhghnW+62PwbmITwUzGRdE/jtK4=";
+      hash = "sha256-5uoS7vKmYTnN/NVyy++jdKJx27Us5/scfbbwLrg1+eA=";
     };
     "aarch64-linux" = {
       slug = "linux-arm64";
       triple = "aarch64-unknown-linux-musl";
-      hash = "sha256-9lMEdys2kpYsMMIVqrFdetGWtkl9prpsTD9QYOyzyw4=";
+      hash = "sha256-1dpz+vGn5FxnY73FoKrIay3iPrDWAjZa42cOH3hYXK0=";
     };
     "x86_64-darwin" = {
       slug = "darwin-x64";
       triple = "x86_64-apple-darwin";
-      hash = "sha256-GsWHRAxChlr3GP+fVspH4HRS2Yie3Ik699mREOu8JnQ=";
+      hash = "sha256-qem5EhHgnM6qOEEaNT8fCwX2lH4YYtSpVUb3yJO6//g=";
     };
     "aarch64-darwin" = {
       slug = "darwin-arm64";
       triple = "aarch64-apple-darwin";
-      hash = "sha256-BJwGjTzqroj5rVRajQRs4oQgM8OAOvR4b6AMaxm0604=";
+      hash = "sha256-WjdO+tW+acMM5vKbEGgLUZTjQGiPibbfkQUoX+b5yKg=";
     };
   };
 
