@@ -19,7 +19,7 @@
     let
       inherit (nixpkgs) lib;
 
-      version = "v0.11.7";
+      version = "v0.11.8";
 
       systems = [
         "x86_64-linux"
