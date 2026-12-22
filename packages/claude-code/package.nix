@@ -2,7 +2,7 @@
 
 let
   inherit (pkgs) stdenv lib;
-  version = "2.1.354";
+  version = "2.1.355";
 
   # upstream ships platform-native binaries as separate npm packages under
   # @anthropic-ai/claude-code-<platform>; the wrapper package is just a
@@ -10,19 +10,19 @@ let
   sources = {
     "x86_64-linux" = {
       slug = "linux-x64";
-      hash = "sha256-eVAccI7UVPfVk6gA0MSU60GYOG1upiir2+HSxDc/hJE=";
+      hash = "sha256-iQ2M/z0Rpkuotcfe0V2CCNmchx9xOnFF4ae7UOborpU=";
     };
     "aarch64-linux" = {
       slug = "linux-arm64";
-      hash = "sha256-ur629QYQykPXLhdJuZxbYyw+nZc2TuNsQ3tIGSzKdnY=";
+      hash = "sha256-esS2qrVGBe7Og4F3cKl/m1zPlz5oKnorKM9lZedGy9g=";
     };
     "x86_64-darwin" = {
       slug = "darwin-x64";
-      hash = "sha256-xhOCMBnh84rea3N3bn0lUgbGebCpF2+M/zFVFmPxZR4=";
+      hash = "sha256-wJBzyCuhN7iNm/M2a0X5h3pkqgovqw8Da7Ito0/FfLE=";
     };
     "aarch64-darwin" = {
       slug = "darwin-arm64";
-      hash = "sha256-FQbTJ42Ic7vfHs+aJwze295SVE5zKwtRoA5dLT11hAI=";
+      hash = "sha256-xdWQysUzyvfm0vxsIrIHOyf3V8aGNhFJv7PxLwIkeVk=";
     };
   };
 
